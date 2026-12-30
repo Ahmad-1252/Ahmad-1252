@@ -1,5 +1,5 @@
 <p>
-<img src="assets/banner.png" alt="Muhammad Ahmad. Python data pipelines. iPhone, iPad and Mac apps." width="100%">
+<img src="assets/hero.png" alt="Muhammad Ahmad. Python data pipelines. iPhone, iPad and Mac apps." width="100%">
 </p>
 
 I build Python pipelines that collect and check messy data, and native apps for iPhone, iPad and Mac. I work as a Python developer at QuarkSol in Faisalabad, Pakistan.
@@ -16,24 +16,24 @@ I build Python pipelines that collect and check messy data, and native apps for 
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Ahmad-1252/University-Recommendation-system"><img src="assets/card-university.png" alt="A laptop ranking four universities, with a golden university building and a graduation cap in front" width="100%"></a>
-<h4><a href="https://github.com/Ahmad-1252/University-Recommendation-system">UniRecommender</a></h4>
+<p><b><a href="https://github.com/Ahmad-1252/University-Recommendation-system">UniRecommender</a></b></p>
 <p>Suggests university programmes that match a student’s grades and interests, using LightGBM. <b>Start here to read my code.</b></p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/card-flightradar24.png" alt="Planes flying yellow routes around a blue globe" width="100%">
-<h4>FlightRadar24 data</h4>
+<p><b>FlightRadar24 data</b></p>
 <p>Collects aircraft and airline data with eight worker processes, and carries on from the last checkpoint after a stop.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/card-quesgen.png" alt="A stack of pages, with lines joining three passages to question cards" width="100%">
-<h4>QuesGen AI</h4>
+<p><b>QuesGen AI</b></p>
 <p>Turns a long PDF into practice questions, and cites the page each answer came from.</p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/card-kiwi.png" alt="A calendar with yellow dates beside a globe with flight routes" width="100%">
-<h4>Kiwi flights</h4>
+<p><b>Kiwi flights</b></p>
 <p>Searches many dates and routes at once for the cheapest fares, from Python code or the command line.</p>
 </td>
 </tr>
@@ -45,24 +45,24 @@ I build Python pipelines that collect and check messy data, and native apps for 
 <tr>
 <td width="50%" valign="top">
 <img src="assets/card-canary.png" alt="A blue invoice with a microphone, plumbing tools and keyboard keys" width="100%">
-<h4>Canary Invoice</h4>
+<p><b>Canary Invoice</b></p>
 <p><b>Mac.</b> Takes a job from estimate to invoice, signature and payment, with a live preview of the page.</p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/card-clearpen.png" alt="A handwritten page with corrections marked in blue, beside an envelope" width="100%">
-<h4>Clearpen</h4>
+<p><b>Clearpen</b></p>
 <p><b>iPhone, iPad and Mac.</b> Fixes grammar mistakes and explains each one in your own language.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/card-plagiarism.png" alt="An iPhone showing a similarity report, beside a folder marked PDF" width="100%">
-<h4>Plagiarism Checker</h4>
+<p><b>Plagiarism Checker</b></p>
 <p><b>iPhone and iPad.</b> Shows each match beside the source it came from.</p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/card-country-days.png" alt="A dial showing 28 days left above a strip of coloured days" width="100%">
-<h4>Country Days Tracker</h4>
+<p><b>Country Days Tracker</b></p>
 <p><b>iPhone and iPad, built with a teammate.</b> Counts the days you spend in each country against visa and residency limits.</p>
 </td>
 </tr>
